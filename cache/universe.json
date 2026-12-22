@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-15",
+ "asof": "2026-12-22",
  "list": [
   {
    "sym": "MMM",
@@ -2567,7 +2567,7 @@
    "sym": "SYY",
    "name": "Sysco",
    "ind": "Consumer Staples",
-   "cik": 96021
+   "cik": 2134688
   },
   {
    "sym": "TMUS",
@@ -3020,10 +3020,10 @@
    "cik": 1555280
   },
   {
-   "sym": "ALNY",
-   "name": "Alnylam Pharmaceuticals",
-   "ind": "Health Care",
-   "cik": 1178670
+   "sym": "ANT",
+   "name": "Anthropic",
+   "ind": "Technology",
+   "cik": 2130357
   },
   {
    "sym": "ARM",
@@ -3050,16 +3050,16 @@
    "cik": 1650107
   },
   {
-   "sym": "CRWV",
-   "name": "CoreWeave",
-   "ind": "Technology",
-   "cik": 1769628
-  },
-  {
    "sym": "FER",
    "name": "Ferrovial",
    "ind": "Industrials",
    "cik": 1468522
+  },
+  {
+   "sym": "MDLN",
+   "name": "Medline Inc.",
+   "ind": "Health Care",
+   "cik": 2046386
   },
   {
    "sym": "MELI",
