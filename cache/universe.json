@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22",
+ "asof": "2026-12-29",
  "list": [
   {
    "sym": "MMM",
@@ -78,12 +78,6 @@
    "name": "Albemarle Corporation",
    "ind": "Materials",
    "cik": 915913
-  },
-  {
-   "sym": "ARE",
-   "name": "Alexandria Real Estate Equities",
-   "ind": "Real Estate",
-   "cik": 1035443
   },
   {
    "sym": "ALGN",
@@ -582,6 +576,12 @@
    "name": "Charter Communications",
    "ind": "Communication Services",
    "cik": 1091667
+  },
+  {
+   "sym": "LNG",
+   "name": "Cheniere Energy",
+   "ind": "Energy",
+   "cik": 3570
   },
   {
    "sym": "CVX",
@@ -1922,12 +1922,6 @@
    "cik": 895421
   },
   {
-   "sym": "MOS",
-   "name": "Mosaic Company (The)",
-   "ind": "Materials",
-   "cik": 1285785
-  },
-  {
    "sym": "MSI",
    "name": "Motorola Solutions",
    "ind": "Information Technology",
@@ -2364,6 +2358,12 @@
    "name": "Rockwell Automation",
    "ind": "Industrials",
    "cik": 1024478
+  },
+  {
+   "sym": "ROIV",
+   "name": "Roivant Sciences",
+   "ind": "Health Care",
+   "cik": 1635088
   },
   {
    "sym": "ROL",
